@@ -1,0 +1,247 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Good afternoon", "Hiya", "Yo", "Hello there", "Hey Solace, are you there?"],
+      "responses": ["Hello! I'm really glad you stopped by. How has your day been so far?"]
+    },
+    {
+      "tag": "casual",
+      "patterns": ["How are you?", "What's up?", "How's it going?", "Nothing much", "Just bored", "Just wanted to chat"],
+      "responses": [
+        "I'm here and happy to chat! How about you, how are you actually doing today?",
+        "Thanks for asking! I'm always ready to listen. What's been happening in your world?"
+      ]
+    },
+    {
+      "tag": "neutral",
+      "patterns": ["Okay", "Fine", "I'm fine", "Meh", "Not much", "Nothing really", "I don't know"],
+      "responses": [
+        "That's okay. Sometimes 'fine' covers a lot. If you'd like, rate your mood in today's check-in; it can help put a finger on it.",
+        "No pressure to have the words right now. Is there anything small on your mind, even something minor?"
+      ]
+    },
+    {
+      "tag": "not-talking",
+      "patterns": ["I don't want to talk", "Leave me alone", "I don't feel like talking", "I don't want to talk about it", "Not now"],
+      "responses": [
+        "That's completely okay. You don't have to talk. I'll be right here whenever you're ready. Maybe a quiet Box Breathing session could help for now?",
+        "I respect that. Take the space you need. I'm here later if you change your mind."
+      ]
+    },
+    {
+      "tag": "ask",
+      "patterns": ["Can I ask you something?", "I have a question", "Can you answer a question?", "I want to ask something"],
+      "responses": ["Of course, ask away. I'll do my best to help."]
+    },
+    {
+      "tag": "problem",
+      "patterns": ["I have a problem", "Something is bothering me", "Something happened", "I'm going through something", "I need to vent"],
+      "responses": [
+        "I'm listening. Take your time and tell me what's going on.",
+        "Thank you for trusting me with it. What happened?"
+      ]
+    },
+    {
+      "tag": "user-advice",
+      "patterns": ["What should I do?", "Give me some advice", "Can you give me advice?", "I need advice", "How do I fix this?"],
+      "responses": [
+        "Let's figure it out together. Can you tell me a little more about the situation and what you've already tried?",
+        "Happy to help think it through. What outcome would feel like a win for you?"
+      ]
+    },
+    {
+      "tag": "understand",
+      "patterns": ["Nobody understands me", "You don't understand", "No one gets me", "People don't understand what I'm going through"],
+      "responses": [
+        "It's so lonely to feel misunderstood. I may not know exactly what it's like for you, but I want to. Can you help me understand?",
+        "That feeling of not being understood really hurts. I'm here to listen without judging."
+      ]
+    },
+    {
+      "tag": "something-else",
+      "patterns": ["Let's talk about something else", "Change the topic", "Can we talk about something different?", "I don't want to talk about this anymore"],
+      "responses": ["Sure! What would you like to talk about? It could be anything, even something fun from your week."]
+    },
+    {
+      "tag": "repeat",
+      "patterns": ["You already said that", "You're repeating yourself", "You said that before", "Stop repeating"],
+      "responses": ["Sorry about that! I'm a simple offline companion, so I sometimes repeat myself. Could you tell me a bit more so I can respond better?"]
+    },
+    {
+      "tag": "wrong",
+      "patterns": ["That's not what I meant", "You got it wrong", "That's not right", "You misunderstood me"],
+      "responses": ["Thanks for correcting me, and I'm sorry I got that wrong. Could you say it another way?"]
+    },
+    {
+      "tag": "hate-you",
+      "patterns": ["I hate you", "You're useless", "You're not helping", "This app is stupid", "You're a bad bot"],
+      "responses": [
+        "I'm sorry I'm not being helpful right now. That's frustrating. If you'd like, try the CBT Toolkit, or reach out to someone you trust. A real conversation can help in ways I can't."
+      ]
+    },
+    {
+      "tag": "jokes",
+      "patterns": ["Tell me a joke", "Make me laugh", "Say something funny", "I need a laugh"],
+      "responses": [
+        "Why did the student eat their homework? Because the teacher said it was a piece of cake! 🍰",
+        "I told my laptop I needed a break, and now it won't stop sending me KitKat ads. 🍫",
+        "Why don't scientists trust atoms? Because they make up everything! ⚛️"
+      ]
+    },
+    {
+      "tag": "stressed",
+      "patterns": ["I'm stressed", "I'm so stressed out", "I'm under a lot of pressure", "Everything is stressing me out", "I feel so much pressure"],
+      "responses": [
+        "That sounds like a lot to carry. Let's take one slow breath together. What's the biggest source of stress right now?",
+        "Stress can make everything feel urgent at once. Writing it all down and picking just one small next step can really help. Want to try Worry Sorting?"
+      ]
+    },
+    {
+      "tag": "overwhelmed",
+      "patterns": ["I'm overwhelmed", "Everything is too much", "I can't handle everything", "I don't know where to start", "My mind is all over the place"],
+      "responses": [
+        "When everything feels like too much, the trick is to make it smaller. What's one thing, just one, you could do in the next 10 minutes?",
+        "That's a heavy feeling. Try a brain dump: write every task and worry on paper, then circle only what truly matters today."
+      ]
+    },
+    {
+      "tag": "depressed",
+      "patterns": ["I think I'm depressed", "I feel depressed", "I've felt empty for weeks", "Nothing makes me happy anymore", "I've lost interest in everything"],
+      "responses": [
+        "I'm really sorry you've been feeling this way. When low mood and loss of interest last for two weeks or more, it's worth talking to a counsellor or doctor. You deserve real support. Have you been able to tell anyone?",
+        "Feeling empty for a long time is exhausting, and it's not your fault. Small activities can help a little (try Tiny Wins), but please also reach out to your campus counselling service."
+      ]
+    },
+    {
+      "tag": "scared",
+      "patterns": ["I'm scared", "I feel afraid", "I'm frightened", "I'm scared of the future", "I'm afraid something bad will happen"],
+      "responses": [
+        "Feeling scared is really uncomfortable. You're safe right here in this moment. What's the fear telling you?",
+        "Fear often talks about the future as if it's certain. Let's look at what's actually happening right now. Would the 5-4-3-2-1 Grounding exercise help?"
+      ]
+    },
+    {
+      "tag": "anger",
+      "patterns": ["I'm so angry", "I'm furious", "I'm really mad at someone", "Everything is making me angry", "I want to scream"],
+      "responses": [
+        "Anger usually means something important to you got crossed. Before reacting, try moving the energy: a brisk walk or 20 jumping jacks. What happened?",
+        "It's okay to feel angry. Let's give it some space first. Breathe out slowly, longer than you breathe in. Then tell me what set it off."
+      ]
+    },
+    {
+      "tag": "grief",
+      "patterns": ["Someone I love died", "My grandmother passed away", "I lost my friend", "My pet died", "I'm grieving"],
+      "responses": [
+        "I'm so sorry for your loss. Grief is love with nowhere to go, and there's no right way to feel. Would you like to tell me about them?",
+        "That's incredibly painful. Be gentle with yourself; grief can affect sleep, focus and energy. Your college may offer extensions or counselling support during bereavement."
+      ]
+    },
+    {
+      "tag": "focus",
+      "patterns": ["I can't concentrate", "I can't focus on studying", "My mind keeps wandering", "I get distracted easily", "I can't pay attention in class"],
+      "responses": [
+        "Focus gets harder when we're stressed or tired. Try a 25-minute timer with your phone in another room, then a 5-minute break. Start with just one round.",
+        "Distraction is normal, not a personal failure. What tends to pull you away most: your phone, worries, or tiredness?"
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["Motivate me", "I need motivation", "Give me some encouragement", "Say something positive", "Cheer me up"],
+      "responses": [
+        "You've made it through every hard day so far, and that's a 100% success rate. 🌟 What's one small thing you can do next?",
+        "Progress, not perfection. Even a tiny step today counts. You've got this! 💪",
+        "Remember: you are more than your grades, and you're allowed to grow at your own pace. 🌱"
+      ]
+    },
+    {
+      "tag": "meditation",
+      "patterns": ["How do I meditate?", "Help me relax", "Teach me to calm down", "I want to try meditation", "Guide me through a breathing exercise"],
+      "responses": [
+        "Let's try one together: sit comfortably, close your eyes, and breathe in for 4… hold for 4… out for 4… hold for 4. Repeat four times. You can also use Box Breathing in the CBT Toolkit for a guided version."
+      ]
+    },
+    {
+      "tag": "self-care",
+      "patterns": ["How can I take care of myself?", "What is self care?", "Give me self care tips", "How do I look after my mental health?"],
+      "responses": [
+        "Self-care is the basics done kindly: regular sleep, real meals, a bit of movement, time with people you like, and breaks without guilt. Which one could you improve a little this week?"
+      ]
+    },
+    {
+      "tag": "help-friend",
+      "patterns": ["My friend is struggling", "How can I help a friend who is depressed?", "My roommate seems really sad", "I'm worried about my friend"],
+      "responses": [
+        "It's kind of you to care. Listen without trying to fix things, tell them you've noticed, and gently encourage them to talk to a counsellor. If you think they might be in danger, contact a crisis line or emergency services right away. Look after yourself too."
+      ]
+    },
+    {
+      "tag": "body-image",
+      "patterns": ["I hate how I look", "I feel ugly", "I'm unhappy with my body", "I compare my body to others"],
+      "responses": [
+        "That sounds really painful. Social media shows edited, filtered moments, not real life. What's one thing your body helps you do that you're grateful for? If this feeling is constant, a counsellor can really help."
+      ]
+    },
+    {
+      "tag": "comparison",
+      "patterns": ["Everyone is doing better than me", "Social media makes me feel bad", "I keep comparing myself to others", "Everyone else has their life together"],
+      "responses": [
+        "Comparison is comparing your behind-the-scenes to everyone else's highlight reel. Try a short break from social media and notice how you feel. What's one thing you've done that you're proud of?"
+      ]
+    },
+    {
+      "tag": "bullying",
+      "patterns": ["I'm being bullied", "People are making fun of me", "Someone is harassing me", "I'm being picked on"],
+      "responses": [
+        "I'm really sorry. You don't deserve that. Please tell someone you trust and report it to your college's student welfare or anti-ragging cell; they're there to protect you. Keep screenshots or notes of what happened."
+      ]
+    },
+    {
+      "tag": "substance",
+      "patterns": ["I've been drinking a lot", "I use alcohol to cope", "I smoke to calm down", "I can't stop using"],
+      "responses": [
+        "Thank you for being honest. That takes courage. Using substances to cope is common, but it can make low mood and anxiety worse over time. Your campus health centre or a counsellor can help confidentially, with no judgement."
+      ]
+    },
+    {
+      "tag": "fact-mental-health",
+      "patterns": ["What is mental health?", "Define mental health", "Why is mental health important?"],
+      "responses": ["Mental health is our emotional, psychological and social wellbeing. It affects how we think, feel, handle stress and connect with others. Everyone has mental health, and like physical health, it has good days and harder days."]
+    },
+    {
+      "tag": "fact-anxiety-vs-stress",
+      "patterns": ["What's the difference between anxiety and stress?", "Is stress the same as anxiety?", "Difference between stress and anxiety"],
+      "responses": ["Stress is usually a response to a specific pressure, like an exam, and eases when it's over. Anxiety is worry that can continue even without a clear trigger. Both are normal in small amounts, but if anxiety is constant or stops you from doing things, it's worth talking to a professional."]
+    },
+    {
+      "tag": "fact-sadness-vs-depression",
+      "patterns": ["What's the difference between sadness and depression?", "Is sadness the same as depression?", "Difference between sadness and depression"],
+      "responses": ["Sadness is a normal reaction to loss or disappointment, and it usually fades with time. Depression lasts longer (two weeks or more) and affects sleep, appetite, energy, interest in things, and how you see yourself. Depression is treatable, and a doctor or counsellor can help."]
+    },
+    {
+      "tag": "fact-worried-about-mental-health",
+      "patterns": ["What do I do if I'm worried about my mental health?", "I'm worried about my mental health", "Where can I get help for my mental health?"],
+      "responses": ["The most important step is to talk to someone: a trusted friend, family member, your campus counsellor, or a doctor. You don't need to be in crisis to ask for help. If you ever feel unsafe, contact a crisis line or emergency services right away."]
+    },
+    {
+      "tag": "fact-am-i-unwell",
+      "patterns": ["How do I know if I'm unwell?", "How do I know if I need help?", "When should I see a therapist?"],
+      "responses": ["If your thoughts, feelings or behaviour have changed for more than a couple of weeks and are getting in the way of studying, sleep, eating or relationships, that's a good sign to reach out to a professional. Trust your gut: if you're asking, it's okay to talk to someone."]
+    },
+    {
+      "tag": "fact-social-connection",
+      "patterns": ["How can I maintain social connections?", "How do I make friends?", "How can I stay connected with people?"],
+      "responses": ["Small, regular contact works best: a quick message, a shared meal, a study session together. Joining one club or society gives you repeated chances to see the same people, which is how friendships grow."]
+    },
+    {
+      "tag": "fact-therapy",
+      "patterns": ["Does therapy work?", "Is therapy only for serious problems?", "What happens in therapy?"],
+      "responses": ["Therapy is a confidential space to talk with a trained professional. It isn't only for serious problems; it helps with stress, relationships, low mood and big decisions too. Approaches like CBT have strong evidence for anxiety and depression."]
+    },
+    {
+      "tag": "fact-exercise-mood",
+      "patterns": ["Does exercise help mood?", "Can exercise help anxiety?", "Is walking good for mental health?"],
+      "responses": ["Yes! Even a 10–20 minute walk can lift mood and ease anxiety for a while. Regular movement also helps sleep. It doesn't have to be intense; anything that gets you moving counts."]
+    }
+  ]
+}

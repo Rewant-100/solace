@@ -1,0 +1,199 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Hey there", "Hi Solace", "Good morning", "Good evening", "Is anyone there?"],
+      "responses": [
+        "Hi there 🌱 I'm glad you're here. How are you really feeling today?",
+        "Hey! This is a safe space. What's on your mind?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "I have to go", "Talk later", "Good night"],
+      "responses": [
+        "Take care of yourself 💜 I'm here whenever you want to talk.",
+        "Bye for now. Remember to be gentle with yourself today."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That helped", "Thanks a lot", "That's helpful", "I feel a bit better"],
+      "responses": [
+        "You're so welcome. I'm really glad that helped 💜",
+        "Anytime. You did the hard part by reaching out."
+      ]
+    },
+    {
+      "tag": "about-solace",
+      "patterns": ["Who are you?", "What are you?", "What can you do?", "What is Solace?", "Are you a therapist?", "Are you a real person?"],
+      "responses": [
+        "I'm Solace, a self-help companion for students. I can listen, help you untangle thoughts with CBT tools, and suggest exercises. I'm not a therapist, though, so for ongoing struggles your campus counsellor is a great next step."
+      ]
+    },
+    {
+      "tag": "exam-stress",
+      "patterns": ["I'm stressed about exams", "My exams are coming up and I'm panicking", "I have a test tomorrow and I'm not ready", "I'm scared I'll fail my finals", "Midterms are stressing me out", "I can't stop thinking about my exam", "Exam stress is killing me"],
+      "responses": [
+        "Exam pressure is so real. It can make one test feel like it decides your whole future, but it's one step, not the whole story. What's the very next topic you could spend 25 minutes on?",
+        "That sounds stressful. Try a few rounds of Box Breathing first to calm your body, then pick one small chunk of the syllabus. Progress beats perfection."
+      ]
+    },
+    {
+      "tag": "deadlines",
+      "patterns": ["I have too many assignments", "I have so many deadlines", "My assignment is due tomorrow and I haven't started", "I'm behind on all my coursework", "I have three projects due this week"],
+      "responses": [
+        "When everything is due at once, the brain freezes. Let's shrink it: list every task, then circle only the one that's due first. What could you finish in the next 30 minutes?",
+        "That's a heavy load. Asking a professor for an extension early is a skill, not a weakness. Want to try the Tiny Wins exercise to get started?"
+      ]
+    },
+    {
+      "tag": "procrastination",
+      "patterns": ["I keep procrastinating", "I can't make myself study", "I waste all my time on my phone", "I can't get started on my work", "I have no motivation to study"],
+      "responses": [
+        "Procrastination is usually about avoiding an uncomfortable feeling, not laziness. Try the 2-minute rule: start for just 2 minutes, and you're allowed to stop after. Often you won't want to.",
+        "Motivation tends to follow action, not the other way round. Put your phone in another room and do one 15-minute study block. Tiny Wins can help you plan it."
+      ]
+    },
+    {
+      "tag": "anxious",
+      "patterns": ["I feel anxious", "I'm so anxious all the time", "My anxiety is really bad today", "I feel nervous for no reason", "I can't stop worrying", "I'm overthinking everything"],
+      "responses": [
+        "Anxiety can make everything feel urgent and scary. Let's slow down: breathe in for 4, hold for 4, and out for 4. What's the worry that keeps looping?",
+        "That anxious feeling is your body trying to protect you, even if it's overdoing it. The 5-4-3-2-1 Grounding exercise can bring you back to the present. What's fuelling the worry most?"
+      ]
+    },
+    {
+      "tag": "panic",
+      "patterns": ["I'm having a panic attack", "My heart is racing and I can't breathe", "I feel like I'm losing control", "I'm panicking right now"],
+      "responses": [
+        "You're safe, and this feeling will pass. Breathe in slowly through your nose for 4… hold for 4… out through your mouth for 6. Name 5 things you can see around you. I'm right here."
+      ]
+    },
+    {
+      "tag": "lonely",
+      "patterns": ["I feel lonely", "I have no friends at college", "I feel so alone", "Nobody talks to me", "I feel left out", "Everyone else has friends except me"],
+      "responses": [
+        "Loneliness at college is far more common than it looks; everyone's highlight reel hides it. Is there one person you could send a quick message to today, even just a meme?",
+        "That sounds really hard. You deserve connection. Would joining one club meeting or study group this week feel doable?"
+      ]
+    },
+    {
+      "tag": "homesick",
+      "patterns": ["I miss home", "I'm homesick", "I miss my family", "I want to go back home", "Hostel life is hard and I miss my parents"],
+      "responses": [
+        "Missing home is a sign of how much those people mean to you. A short scheduled call home and one cozy ritual in your room here can help. What do you miss the most?"
+      ]
+    },
+    {
+      "tag": "burnout",
+      "patterns": ["I'm burnt out", "I'm exhausted all the time", "I have no energy left", "I'm so tired of everything", "I feel drained", "I can't keep up anymore"],
+      "responses": [
+        "It sounds like you've been running on empty. Burnout isn't weakness; it's a sign you've carried too much for too long. What's one thing you could drop or postpone today?",
+        "Rest is productive too. Could you give yourself a guilt-free 20-minute break, then pick just one small task?"
+      ]
+    },
+    {
+      "tag": "sleep",
+      "patterns": ["I can't sleep", "I have insomnia", "I stay up all night", "My sleep schedule is ruined", "I keep waking up at night"],
+      "responses": [
+        "Sleep troubles make everything feel heavier. Try putting your phone across the room 30 minutes before bed and doing Box Breathing in the dark. Is something keeping your mind busy at night?"
+      ]
+    },
+    {
+      "tag": "sad",
+      "patterns": ["I feel sad", "I'm feeling down", "I feel low today", "I've been crying a lot", "Everything feels heavy", "I'm not okay"],
+      "responses": [
+        "I'm really sorry you're feeling this way. It's okay to feel sad; you don't have to hide it here. Do you want to tell me what happened?",
+        "That sounds painful. Be as gentle with yourself as you'd be with a close friend. The 5-minute Mood Lift can help you take one small step up."
+      ]
+    },
+    {
+      "tag": "worthless",
+      "patterns": ["I feel worthless", "I'm not good enough", "I'm a failure", "I'm so stupid", "I hate myself", "I'm useless"],
+      "responses": [
+        "That sounds like a really harsh inner critic talking. Would you say that to a friend who was struggling? A Thought Record can help you check the evidence for and against that thought.",
+        "I hear how much pain is behind that. Thoughts like 'I'm a failure' feel like facts, but they're often thinking traps like labeling or all-or-nothing thinking."
+      ]
+    },
+    {
+      "tag": "imposter",
+      "patterns": ["I don't belong in this college", "Everyone is smarter than me", "I feel like a fraud", "I only got in by luck", "I'm not as good as my classmates"],
+      "responses": [
+        "So many students feel this way. It even has a name: imposter syndrome. Feeling like a fraud is emotional reasoning, not evidence. What's one thing you've done this term that took real effort?"
+      ]
+    },
+    {
+      "tag": "breakup",
+      "patterns": ["My girlfriend broke up with me", "My boyfriend left me", "I just went through a breakup", "My relationship ended", "I got dumped"],
+      "responses": [
+        "I'm so sorry. Breakups hurt deeply, especially when you're also juggling classes. It's okay to grieve. Who's someone you could spend time with this week?"
+      ]
+    },
+    {
+      "tag": "roommate",
+      "patterns": ["I'm fighting with my roommate", "My roommate is annoying", "I don't get along with my roommates", "Hostel conflicts are stressing me out"],
+      "responses": [
+        "Living with someone can be really tough. A calm 'I feel… when… could we…' conversation often works better than hinting. What's the main thing bothering you?"
+      ]
+    },
+    {
+      "tag": "family-pressure",
+      "patterns": ["My parents pressure me about grades", "My family expects too much", "I'm scared of disappointing my parents", "My parents want me to choose a career I don't like"],
+      "responses": [
+        "Family expectations can feel like a heavy backpack. Your parents' hopes and your own path can both matter. What would you want them to understand about how you're feeling?"
+      ]
+    },
+    {
+      "tag": "career",
+      "patterns": ["I'm worried about getting a job", "I don't know what to do after college", "I didn't get the internship", "Placements are stressing me out", "Everyone has an internship except me"],
+      "responses": [
+        "Career worries are so common, and comparing yourself to others makes them louder. One rejection isn't a verdict on your future. What's one small step, like updating your resume or emailing your career centre?"
+      ]
+    },
+    {
+      "tag": "money",
+      "patterns": ["I'm stressed about money", "I can't afford my fees", "I'm broke", "Financial problems are stressing me out"],
+      "responses": [
+        "Money stress is really draining. Many colleges have emergency funds, scholarships or fee waivers, and your student office can point you to them. You don't have to figure it out alone."
+      ]
+    },
+    {
+      "tag": "happy",
+      "patterns": ["I feel happy", "I had a great day", "Something good happened today", "I'm feeling good", "I passed my exam", "I'm proud of myself"],
+      "responses": [
+        "I love hearing that! What do you think helped today? Noticing it means you can come back to it on tougher days.",
+        "That's wonderful. Soak it in! Three Good Things is a nice way to lock it in."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["I need help", "Can you help me?", "I don't know what to do", "I need someone to talk to", "Please help"],
+      "responses": [
+        "I'm here and I'm listening. Tell me what's going on, at your own pace.",
+        "Of course. What's been weighing on you the most?"
+      ]
+    },
+    {
+      "tag": "counselling",
+      "patterns": ["Should I see a therapist?", "How do I find a counsellor?", "Does my college have counselling?", "Is it okay to go to therapy?"],
+      "responses": [
+        "Reaching out to a counsellor is a strong, healthy step, not a sign of weakness. Most colleges offer free, confidential counselling. Check your student portal or ask the student affairs office."
+      ]
+    },
+    {
+      "tag": "what-is-cbt",
+      "patterns": ["What is CBT?", "What is cognitive behavioural therapy?", "How does CBT work?", "What are thinking traps?"],
+      "responses": [
+        "CBT (Cognitive Behavioural Therapy) is based on the idea that our thoughts, feelings and actions affect each other. By noticing unhelpful thoughts and testing them, we can feel and act differently. Try Spot the Thinking Trap in the CBT Toolkit!"
+      ]
+    },
+    {
+      "tag": "suicide",
+      "patterns": ["I want to kill myself", "I want to die", "I don't want to live anymore", "I'm thinking about ending my life", "Life isn't worth living"],
+      "responses": [
+        "I'm really glad you told me. Please contact a crisis line or someone you trust right now. The helpline numbers are shown on screen."
+      ]
+    }
+  ]
+}

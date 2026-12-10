@@ -1,0 +1,21 @@
+{
+  "name": "mindmate-app",
+  "version": "1.0.0",
+  "description": "Solace - a mental health companion web app for college students (mood tracking, CBT exercises, empathetic AI chat)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "eval-bot": "node scripts/evaluate-intents.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "@seald-io/nedb": "^4.1.1",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0"
+  }
+}

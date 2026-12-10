@@ -1,0 +1,16 @@
+# Render.com setup for Solace (free plan).
+# On render.com: New -> Blueprint -> pick this GitHub repository -> Apply.
+services:
+  - type: web
+    name: solace
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      # Optional: paste a Claude API key in Render's dashboard for smarter replies.
+      - key: ANTHROPIC_API_KEY
+        sync: false

@@ -1,0 +1,8 @@
+node_modules/
+data/
+.env
+
+# Kaggle dataset: license "Data files (c) Original Authors" does not allow re-sharing.
+# Kept on your computer only. See README -> Chatbot dataset.
+datasets/kaggle-original/
+datasets/intents/kaggle-mental-health.json
